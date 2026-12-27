@@ -1,0 +1,35 @@
+query,page,clicks,impressions,position
+water for coffee,https://coffee.example/blog/best-water,9,900,12.5
+espresso ratio,https://coffee.example/recipes/espresso,30,1311,8
+french press ratio,https://coffee.example/recipes/french-press,115,1219,3
+aeropress recipe,https://coffee.example/recipes/aeropress,404,3880,2.8
+latte art recipe,https://coffee.example/recipes/latte-art,44,1203,7.3
+how to make aeropress,https://coffee.example/recipes/aeropress,289,2737,3.0
+coffee grinder settings,https://coffee.example/guides/grind-size,97,3900,8.6
+chemex recipe,https://coffee.example/recipes/chemex,60,1085,4.6
+how to make pour over,https://coffee.example/recipes/pour-over,412,1394,1.4
+pour over ratio,https://coffee.example/recipes/pour-over,91,553,2
+pour over recipe,https://coffee.example/recipes/pour-over,532,1874,1.0
+chemex ratio,https://coffee.example/recipes/chemex,44,677,6
+turkish coffee ratio,https://coffee.example/recipes/turkish-coffee,12,329,7
+how to make latte art,https://coffee.example/recipes/latte-art,42,1324,7.0
+best burr grinder,https://coffee.example/reviews/burr-grinder,35,4800,11.3
+how to make turkish coffee,https://coffee.example/recipes/turkish-coffee,96,1559,5.4
+cold brew ratio,https://coffee.example/cold-brew,366,6400,2.1
+water for coffee,https://coffee.example/guides/water,24,1400,9.1
+turkish coffee recipe,https://coffee.example/recipes/turkish-coffee,91,2325,5.5
+aeropress ratio,https://coffee.example/recipes/aeropress,25,348,4
+how to make espresso,https://coffee.example/recipes/espresso,54,1124,6.2
+cold brew recipe,https://coffee.example/cold-brew,195,5200,3.2
+how to make chemex,https://coffee.example/recipes/chemex,73,1208,4.6
+how to make moka pot,https://coffee.example/recipes/moka-pot,146,1947,3.8
+latte art ratio,https://coffee.example/recipes/latte-art,17,866,9
+how to make french press,https://coffee.example/recipes/french-press,173,1152,2.2
+coffee grind size chart,https://coffee.example/blog/grind-chart,61,2100,7.4
+french press recipe,https://coffee.example/recipes/french-press,187,1150,1.9
+espresso recipe,https://coffee.example/recipes/espresso,137,2850,6.4
+water for coffee,https://coffee.example/faq,0,120,31
+coffee grind size chart,https://coffee.example/guides/grind-size,110,2600,6.2
+moka pot recipe,https://coffee.example/recipes/moka-pot,207,2598,3.7
+decaf brewing temperature,https://coffee.example/guides/temperature,14,1700,13.8
+moka pot ratio,https://coffee.example/recipes/moka-pot,44,1123,5

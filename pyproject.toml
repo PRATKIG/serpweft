@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "serpweft"
+version = "0.1.0"
+description = "Google Search Console analyzer: find pages with low CTR for their position, queries almost on page one, and keyword cannibalization. Free Python CLI, no API key."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["seo", "google-search-console", "ctr", "keyword-cannibalization", "serp", "analytics", "search-console", "python", "cli"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/serpweft"
+
+[project.scripts]
+serpweft = "serpweft.cli:main"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
